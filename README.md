@@ -1,4 +1,4 @@
-# Star Data Scraper
+# Star Data Scraper — PRO-C127
 
 Collects astronomy table rows and linked details using Selenium, Requests and Beautiful Soup, then writes `final.csv`.
 
